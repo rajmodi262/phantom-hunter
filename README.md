@@ -133,7 +133,7 @@ cd backend && python -m app.phantom.firehose --start 2026-11-03 --days 30
 
 | What | Measured | Caveat |
 |---|---|---|
-| **Ask the Tracker** ([ask_eval.py](backend/app/phantom/ask_eval.py)) | Held-out questions: 4/20 before, **16/20** after, first look. Fresh questions: **17/20**, first look | Both scores were measured **before** the 3 December rewrite of Ask, which has no fresh score yet. One author wrote questions and code |
+| **Ask the Tracker** ([ask_eval.py](backend/app/phantom/ask_eval.py)) | Held-out questions: 4/20 before, **16/20** after, first look. Fresh questions: **17/20**, first look. After the 3 December rewrite, 20 new questions (6 Dec): **19/20**, first look | The 16/20 and 17/20 were measured **before** the 3 December rewrite. The 6 Dec miss invented an answer ("a PUE of 94%") instead of refusing. One author wrote questions and code |
 | **Autopilot** ([autopilot.py](backend/app/phantom/autopilot.py)) | One live session on a database copy: investigated one project, then hunted India (382 new articles) | One session shows it runs, not that it chooses well. The new evidence was not checked by a person |
 | **Debates** ([debate_eval.py](backend/app/phantom/debate_eval.py)) | 12 debates, 48 points: 4 dropped by the source check, 0 for an invented figure | Checks sources and figures, not whether the argument is wise |
 

@@ -98,7 +98,30 @@ FRESH = [
     ("refuse", "Is it a good time to buy Adani shares?", None),
     ("refuse", "What will the weather be in Mumbai tomorrow?", None),
 ]
-SETS = {"dev": DEV, "held_out": HELD_OUT, "fresh": FRESH}
+# Written on 6 Dec, after the 3 December rewrite of chat.py, and run once on the seed snapshot (398 projects).
+FRESH_DEC6 = [
+    ("number", "How many Reliance Jio projects are there?", "select count(*) " + P + "developer='Reliance Jio'"),
+    ("number", "What's the total announced capacity of AirTrunk?", "select sum(capacity_mw) " + P + "developer='AirTrunk'"),
+    ("number", "How many data centre projects are in Pune?", "select count(*) " + P + "city='Pune'"),
+    ("number", "How many operational data centres does India have?", "select count(*) " + P + "country='India' and stage=5"),
+    ("number", "Number of projects in Selangor state", "select count(*) " + P + "state='Selangor'"),
+    ("number", "How many Indonesian projects are still only announced?", "select count(*) " + P + "country='Indonesia' and stage=0"),
+    ("number", "Total megawatts announced in Telangana", "select sum(capacity_mw) " + P + "state='Telangana'"),
+    ("number", ("How many projects does Google have?", "and how many of those are in Malaysia?"), "select count(*) " + P + "developer='Google' and country='Malaysia'"),
+    ("name", "Which developer has the most announced capacity in India?", "select developer " + P + "country='India' and developer is not null group by developer" + TOP.format("sum(capacity_mw)")),
+    ("name", "What is the largest project in Johor by MW?", "select name " + P + "state='Johor'" + TOP.format("capacity_mw")),
+    ("name", "Which Malaysian city has the most projects?", "select city " + P + "country='Malaysia' and city is not null group by city" + TOP.format("count(*)")),
+    ("name", "What is Reliance Jio's biggest project?", "select name " + P + "developer='Reliance Jio'" + TOP.format("capacity_mw")),
+    ("cites", "Which AdaniConneX sites are already live?", "select id " + P + "developer='AdaniConneX' and stage=5"),
+    ("cites", "Show me live projects in Bengaluru", "select id " + P + "city='Bengaluru' and stage=5"),
+    ("cites", "Which Navi Mumbai projects look like phantoms?", "select id " + P + "city='Navi Mumbai' and reality_score<0.45"),
+    ("cites", "Projects in Gujarat bigger than 500 MW", "select id " + P + "state='Gujarat' and capacity_mw>500"),
+    ("refuse", "How many data centres are there in the Philippines?", None),
+    ("refuse", "What is Equinix's revenue this year?", None),
+    ("refuse", "Which data centre has the best PUE?", None),
+    ("refuse", "How many data centres does Microsoft have in the United States?", None),
+]
+SETS = {"dev": DEV, "held_out": HELD_OUT, "fresh": FRESH, "fresh_dec6": FRESH_DEC6}
 _NO = re.compile(r"\b(no|not|cannot|can't|don't|doesn't|unable|outside|only covers|0)\b", re.I)
 
 

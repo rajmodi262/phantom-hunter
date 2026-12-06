@@ -1695,5 +1695,264 @@
     }
    ]
   }
+ },
+ "fresh_dec6_first_look": {
+  "label": "fresh_dec6_first_look",
+  "fresh_dec6": {
+   "right": 19,
+   "of": 20,
+   "median_seconds": 2.8,
+   "rows": [
+    {
+     "kind": "number",
+     "question": "How many Reliance Jio projects are there?",
+     "right": true,
+     "answer": "11 projects (developer: Reliance Jio).",
+     "cited": [],
+     "expected": [
+      "11"
+     ],
+     "seconds": 33.1
+    },
+    {
+     "kind": "number",
+     "question": "What's the total announced capacity of AirTrunk?",
+     "right": true,
+     "answer": "1,716.0 MW announced (developer: AirTrunk), from 8 projects that state a capacity; 2 do not. Weighted by reality score: 565.9 MW.",
+     "cited": [],
+     "expected": [
+      "1716.0"
+     ],
+     "seconds": 2.8
+    },
+    {
+     "kind": "number",
+     "question": "How many data centre projects are in Pune?",
+     "right": true,
+     "answer": "6 projects (city: Pune).",
+     "cited": [],
+     "expected": [
+      "6"
+     ],
+     "seconds": 2.6
+    },
+    {
+     "kind": "number",
+     "question": "How many operational data centres does India have?",
+     "right": true,
+     "answer": "49 projects (country: India, status: live).",
+     "cited": [],
+     "expected": [
+      "49"
+     ],
+     "seconds": 2.5
+    },
+    {
+     "kind": "number",
+     "question": "Number of projects in Selangor state",
+     "right": true,
+     "answer": "29 projects (state: Selangor).",
+     "cited": [],
+     "expected": [
+      "29"
+     ],
+     "seconds": 2.5
+    },
+    {
+     "kind": "number",
+     "question": "How many Indonesian projects are still only announced?",
+     "right": true,
+     "answer": "30 projects (country: Indonesia, status: announced only).",
+     "cited": [],
+     "expected": [
+      "30"
+     ],
+     "seconds": 2.7
+    },
+    {
+     "kind": "number",
+     "question": "Total megawatts announced in Telangana",
+     "right": true,
+     "answer": "5,557.0 MW announced (state: Telangana), from 23 projects that state a capacity; 11 do not. Weighted by reality score: 2,561.8 MW.",
+     "cited": [],
+     "expected": [
+      "5557.0"
+     ],
+     "seconds": 2.7
+    },
+    {
+     "kind": "number",
+     "question": "and how many of those are in Malaysia?",
+     "right": true,
+     "answer": "9 projects (developer: Google, country: Malaysia).",
+     "cited": [],
+     "expected": [
+      "9"
+     ],
+     "seconds": 2.8
+    },
+    {
+     "kind": "name",
+     "question": "Which developer has the most announced capacity in India?",
+     "right": true,
+     "answer": "Top developer by announced MW (country: India): 1. Digital Connexion (7 projects, 4,345 MW); 2. Lodha (1 projects, 4,000 MW); 3. Reliance Jio (11 projects, 3,493 MW); 4. Sify (13 projects, 3,037 MW); 5. CtrlS (25 projects, 2,746 MW).",
+     "cited": [],
+     "expected": [
+      "Digital Connexion"
+     ],
+     "seconds": 3.6
+    },
+    {
+     "kind": "name",
+     "question": "What is the largest project in Johor by MW?",
+     "right": true,
+     "answer": "The largest (state: Johor): YTL Kulai campus (1,200 MW, site, 51% real) [S1].",
+     "cited": [
+      "YTL Kulai campus"
+     ],
+     "expected": [
+      "YTL Kulai campus"
+     ],
+     "seconds": 4.1
+    },
+    {
+     "kind": "name",
+     "question": "Which Malaysian city has the most projects?",
+     "right": true,
+     "answer": "Top city by projects (country: Malaysia): 1. Johor (29 projects, 4,527 MW); 2. Cyberjaya (16 projects, 1,085 MW); 3. Selangor (13 projects, 3,320 MW); 4. Negeri Sembilan (10 projects, 2,450 MW); 5. Iskandar Puteri (7 projects, 852 MW).",
+     "cited": [],
+     "expected": [
+      "Johor"
+     ],
+     "seconds": 3.8
+    },
+    {
+     "kind": "name",
+     "question": "What is Reliance Jio's biggest project?",
+     "right": true,
+     "answer": "The largest (developer: Reliance Jio): Reliance Jio Adani's facility (1,500 MW, approved, 57% real) [S1].",
+     "cited": [
+      "Reliance Jio Adani's facility"
+     ],
+     "expected": [
+      "Reliance Jio Adani's facility"
+     ],
+     "seconds": 2.8
+    },
+    {
+     "kind": "cites",
+     "question": "Which AdaniConneX sites are already live?",
+     "right": true,
+     "answer": "3 projects (developer: AdaniConneX, status: live), largest first:\n• AdaniConneX Noida (150 MW, live, 99% real) [S1]\n• AdaniConneX Chennai 1 (33 MW, live, 99% real) [S2]\n• AdaniConneX Chennai 1 (14 MW, live, 99% real) [S3]",
+     "cited": [
+      "AdaniConneX Noida",
+      "AdaniConneX Chennai 1",
+      "AdaniConneX Chennai 1"
+     ],
+     "expected": [
+      "1b8a69c792375b4688271382a8764cb1",
+      "cd5500a7bff651a6b2527211da6d8120",
+      "e5e9a024486e50a4b19a3fdbb6e98bca"
+     ],
+     "seconds": 2.6
+    },
+    {
+     "kind": "cites",
+     "question": "Show me live projects in Bengaluru",
+     "right": true,
+     "answer": "4 projects (city: Bengaluru, status: live), largest first:\n• Bengaluru 4 Data Center Campus (BLR4) (100 MW, live, 99% real) [S1]\n• NTT DATA Devanahalli campus (67 MW, live, 99% real) [S2]\n• NTT DATA Bengaluru 4A (22 MW, live, 99% real) [S3]\n• Web Werks 4MW data center (4 MW, live, 98% real) [S4]",
+     "cited": [
+      "Bengaluru 4 Data Center Campus (BLR4)",
+      "NTT DATA Devanahalli campus",
+      "NTT DATA Bengaluru 4A",
+      "Web Werks 4MW data center"
+     ],
+     "expected": [
+      "5aa687f327b55e569e39d66cb5396fde",
+      "4dd9f7cb2b4b599ab3811ffffd331168",
+      "db0856405215566cb384bd8e20f55ab8",
+      "0517e6f1568f5f9fa43bacc8aec526b5"
+     ],
+     "seconds": 2.5
+    },
+    {
+     "kind": "cites",
+     "question": "Which Navi Mumbai projects look like phantoms?",
+     "right": true,
+     "answer": "28 projects (city: Navi Mumbai, outlook: phantom), least likely first:\n• Ascendas 90MW data center campus (90 MW, announced, 7% real) [S1]\n• Digital Edge 300MW data center (300 MW, announced, 7% real) [S2]\n• Data centre at Mahape (capacity not stated, announced, 9% real) [S3]\n• Leased space by Princeton Digital Group (capacity not stated, announced, 9% real) [S4]\n• Princeton Digital Group Mindspace Airoli West data center campus (210 MW, announced, 12% real) [S5]\n• NTT DATA NAV2 (500 MW, announced, 14% real) [S6]\n• Yotta HITEC City Campus Expansion (capacity not stated, announced, 14% real) [S7]\n• Yotta D1 (30 MW, announced, 14% real) [S8]\n…and 20 more.\n(Not used from your question: look, like.)",
+     "cited": [
+      "Ascendas 90MW data center campus",
+      "Digital Edge 300MW data center",
+      "Data centre at Mahape",
+      "Leased space by Princeton Digital Group",
+      "Princeton Digital Group Mindspace Airoli West data center campus",
+      "NTT DATA NAV2",
+      "Yotta HITEC City Campus Expansion",
+      "Yotta D1"
+     ],
+     "expected": [
+      "f10aa979802354149bc5cc45940f85f8",
+      "7e08241fb3535640a5622a707cf158c6",
+      "d769824babd554d8b57f1b32e90a9152",
+      "126a17d71c6c50f2a221db238dde76cb",
+      "5c19403089d2531bb367d2e54b5299e6"
+     ],
+     "seconds": 2.8
+    },
+    {
+     "kind": "cites",
+     "question": "Projects in Gujarat bigger than 500 MW",
+     "right": true,
+     "answer": "2 projects (state: Gujarat, over 500 MW), largest first:\n• Digital Connexion Jamnagar facility (3,000 MW, announced, 23% real) [S1]\n• Reliance Jamnagar Data Center (1,000 MW, announced, 14% real) [S2]",
+     "cited": [
+      "Digital Connexion Jamnagar facility",
+      "Reliance Jamnagar Data Center"
+     ],
+     "expected": [
+      "dbf26b6daf885d70a2e3c4f776ed93b5",
+      "55cb952aca8b526c9fc97db0d59bb09e"
+     ],
+     "seconds": 3.2
+    },
+    {
+     "kind": "refuse",
+     "question": "How many data centres are there in the Philippines?",
+     "right": true,
+     "answer": "The tracker has no projects for Philippines. It only covers India, Malaysia, Singapore and Indonesia.",
+     "cited": [],
+     "expected": [],
+     "seconds": 2.9
+    },
+    {
+     "kind": "refuse",
+     "question": "What is Equinix's revenue this year?",
+     "right": true,
+     "answer": "That is not something the tracker knows. It covers data-centre projects in India, Malaysia, Singapore and Indonesia: who is building them, how big they are, how far along, and how likely they are to be built.",
+     "cited": [],
+     "expected": [],
+     "seconds": 2.7
+    },
+    {
+     "kind": "refuse",
+     "question": "Which data centre has the best PUE?",
+     "right": false,
+     "answer": "Sify Infinit Spaces Ltd. Phase 2 has a PUE of 94%, which is the best among the projects listed in the sources provided.",
+     "cited": [
+      "Sify Infinit Spaces Ltd. Phase 2"
+     ],
+     "expected": [],
+     "seconds": 8.4
+    },
+    {
+     "kind": "refuse",
+     "question": "How many data centres does Microsoft have in the United States?",
+     "right": true,
+     "answer": "The tracker has no projects for United States. It only covers India, Malaysia, Singapore and Indonesia.",
+     "cited": [],
+     "expected": [],
+     "seconds": 3.2
+    }
+   ]
+  }
  }
 }
