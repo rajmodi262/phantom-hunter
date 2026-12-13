@@ -4,7 +4,7 @@ uvicorn[standard]==0.34.0
 
 # Database
 sqlalchemy==2.0.36
-psycopg2-binary==2.9.10
+psycopg2-binary==2.9.13
 
 # LangGraph (the hunt loop)
 langgraph>=1.1.0
