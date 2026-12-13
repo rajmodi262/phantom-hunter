@@ -41,7 +41,7 @@ jobs:
         npm ci
         npm run build
         cp dist/index.html dist/404.html   # deep links (/phantom/<id>) are routes inside the app, not files
-    - uses: actions/upload-pages-artifact@v4
+    - uses: actions/upload-pages-artifact@v5
       with:
         path: frontend/dist
 
