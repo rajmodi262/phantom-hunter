@@ -153,7 +153,8 @@ export default function PhantomHunter() {
   };
 
   const alive = useRef(true);
-  useEffect(() => () => { alive.current = false; }, []);
+  // set true on mount too: React StrictMode (dev) mounts, unmounts and mounts again, which left this false and dropped every answer
+  useEffect(() => { alive.current = true; return () => { alive.current = false; }; }, []);
   const show = (m: NonNullable<typeof askMemo>) => m.run.then(() => { if (alive.current && askMemo === m) { setAnswer(m.answer!); setAsked(m.asked); setAsking(false); } });
   useEffect(() => { if (askMemo && !askMemo.answer) show(askMemo); }, []);   // a question still running from an earlier visit
   useEffect(() => {
