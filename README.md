@@ -44,6 +44,75 @@ docker run --env-file .env -p 8000:8000 phantom-hunter
 
 On Windows, `Start_PhantomHunter.bat` starts it without Docker. The project has 191 server tests and 20 for the page.
 
+## Data model
+
+Every project keeps the articles and quotes that support it.
+
+```mermaid
+erDiagram
+  ph_articles ||--o{ ph_mentions : has
+  ph_projects ||--o{ ph_mentions : has
+  ph_articles ||--o{ ph_evidence : has
+  ph_projects ||--o{ ph_evidence : has
+  ph_projects ||--o{ ph_anomalies : has
+  users ||--o{ ph_feedback : has
+  ph_articles {
+    guid id
+    string url
+    string title
+    string source
+    string feed
+  }
+  ph_projects {
+    guid id
+    string name
+    string developer
+    string city
+    string state
+  }
+  ph_mentions {
+    guid id
+    guid article_id
+    guid project_id
+    json data
+    json verification
+  }
+  ph_evidence {
+    guid id
+    guid project_id
+    guid article_id
+    string layer
+    text detail
+  }
+  ph_anomalies {
+    guid id
+    guid project_id
+    string kind
+    string severity
+    text message
+  }
+  ph_feedback {
+    guid id
+    string kind
+    string subject
+    boolean useful
+    text note
+  }
+  ph_runs {
+    guid id
+    string region
+    string status
+    json stats
+    json log
+  }
+  users {
+    guid id
+    string email
+    string name
+    string role
+  }
+```
+
 ## Limits
 
 - It uses public news only. It can name a power supplier for just 14 projects.
